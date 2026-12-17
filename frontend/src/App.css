@@ -1,0 +1,335 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #263449;
+}
+
+/* LOGIN ADMIN */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #061b36, #0b5596);
+}
+
+.login-box {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 40px 35px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px #00000040;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.login-box h1 {
+  text-align: center;
+  color: #082b55;
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.login-box p {
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.login-box label {
+  color: #263449;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+}
+
+.login-box input:focus {
+  border-color: #0b5596;
+  box-shadow: 0 0 0 3px #0b559620;
+}
+
+.login-box button {
+  margin-top: 12px;
+  padding: 14px;
+  background: #0b5596;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background: #082b55;
+}
+
+.login-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 11px;
+  border-radius: 6px;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* DASHBOARD ADMIN */
+.admin {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #082b55;
+  color: white;
+  padding: 28px 18px;
+  flex-shrink: 0;
+}
+
+.sidebar h2 {
+  font-size: 27px;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+
+.sidebar p {
+  font-size: 12px;
+  color: #cbd5e1;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  padding: 14px 12px;
+  margin-bottom: 10px;
+  text-align: left;
+  color: white;
+  background: transparent;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.sidebar button:hover {
+  background: #174b83;
+}
+
+.sidebar button.logout {
+  background: #c62828;
+  margin-top: 30px;
+}
+
+.sidebar button.logout:hover {
+  background: #a71919;
+}
+
+.admin-content {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px #0000000d;
+}
+
+.admin-header h1 {
+  color: #082b55;
+  font-size: 25px;
+}
+
+.admin-header span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.admin-content h2 {
+  color: #082b55;
+  margin-bottom: 20px;
+}
+
+.panel,
+.form-admin {
+  background: white;
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px #0000000d;
+}
+
+.panel h3,
+.form-admin h3 {
+  color: #082b55;
+  margin-bottom: 18px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+th,
+td {
+  padding: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  font-size: 13px;
+}
+
+th {
+  background: #edf3fa;
+  color: #082b55;
+}
+
+tr:hover td {
+  background: #f8fafc;
+}
+
+button {
+  cursor: pointer;
+}
+
+.admin-content button {
+  background: #0b5596;
+  color: white;
+  border: none;
+  padding: 9px 13px;
+  border-radius: 5px;
+  margin: 3px;
+  font-size: 12px;
+}
+
+.admin-content button:hover {
+  opacity: 0.85;
+}
+
+.admin-content button.hapus {
+  background: #c62828;
+}
+
+.admin-content button.batal {
+  background: #64748b;
+}
+
+.form-admin {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 750px;
+}
+
+.form-admin input,
+.form-admin textarea,
+.admin-content select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  background: white;
+}
+
+.form-admin textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.form-admin label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.form-admin button {
+  align-self: flex-start;
+  padding: 11px 18px;
+  font-size: 13px;
+}
+
+.pesan {
+  background: #e0f2fe;
+  color: #075985;
+  border: 1px solid #bae6fd;
+  padding: 13px;
+  border-radius: 7px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 768px) {
+  .admin {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .sidebar p {
+    margin-bottom: 15px;
+  }
+
+  .sidebar button {
+    display: inline-block;
+    width: auto;
+    margin: 3px;
+  }
+
+  .admin-content {
+    padding: 15px;
+  }
+
+  .admin-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .login-box {
+    padding: 30px 22px;
+  }
+}

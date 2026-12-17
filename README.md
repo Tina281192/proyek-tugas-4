@@ -1,0 +1,57 @@
+# Website Admin Politeknik Saint Paul Sorong
+
+## Deskripsi Proyek
+Website administrasi Politeknik Saint Paul Sorong dibuat untuk memenuhi tugas pengembangan aplikasi berbasis React dan Node.js.
+
+## Teknologi yang Digunakan
+- React JS
+- Vite
+- Node.js
+- Express JS
+- CSS
+- JavaScript
+
+## Fitur Admin
+1. Login Admin
+2. Melihat data pendaftaran Proposal
+3. Melihat data pendaftaran Sidang Akhir
+4. Melihat data pendaftaran Sidang Tutup
+5. Mengubah status pendaftaran
+6. Menghapus data pendaftaran
+7. Menambah, mengedit, dan menghapus berita
+8. Menambah, mengedit, dan menghapus lowongan karir
+9. Mengelola informasi Yudisium
+10. Logout Admin
+
+## Akun Login Demo
+- Username: admin
+- Password: admin123
+
+## Cara Menjalankan Proyek
+
+### 1. Menjalankan Backend
+Buka terminal pada folder backend, kemudian jalankan:
+
+```bash
+npm install
+npm start
+```
+
+Backend berjalan pada:
+http://localhost:3000
+
+### 2. Menjalankan Frontend
+Buka terminal baru pada folder frontend, kemudian jalankan:
+
+```bash
+npm install
+npm run dev
+```
+
+Frontend berjalan pada:
+http://localhost:5173
+
+## Catatan
+Data aplikasi saat ini disimpan sementara menggunakan variabel di backend. Data akan kembali ke data awal jika server backend dimulai ulang.
+
+Login admin merupakan fitur demonstrasi dan belum menggunakan autentikasi server yang aman.
