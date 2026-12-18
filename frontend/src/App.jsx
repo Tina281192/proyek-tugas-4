@@ -89,24 +89,32 @@ function App() {
     setPesan("");
   }
 
-  async function ubahStatus(jenis, id, status) {
-    try {
-      const response = await fetch(
-        `${API}/api/pendaftaran/${jenis}/${id}`,
-        {
-          method: "PUT",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ status }),
-        }
-      );
+ 
+async function ubahStatus(jenis, id, status) {
+  try {
+    const response = await fetch(
+      `${API}/api/pendaftaran/${jenis}/${id}`,
+      {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ status }),
+      }
+    );
 
-      if (!response.ok) throw new Error("Status gagal diubah");
-      setPesan("Status pendaftar berhasil diubah");
-      ambilData();
-    } catch (error) {
-      setPesan(error.message);
+    const hasil = await response.json();
+
+    if (!response.ok) {
+      throw new Error(hasil.pesan || hasil.message || "Status gagal diubah");
     }
+
+    setPesan("Status pendaftar berhasil diubah");
+    await ambilData();
+
+  } catch (error) {
+    setPesan(error.message);
   }
+}
+ 
 
   async function hapusPendaftar(jenis, id) {
     if (!confirm("Yakin ingin menghapus pendaftar ini?")) return;

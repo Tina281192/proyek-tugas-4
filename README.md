@@ -52,6 +52,12 @@ Frontend berjalan pada:
 http://localhost:5173
 
 ## Catatan
-Data aplikasi saat ini disimpan sementara menggunakan variabel di backend. Data akan kembali ke data awal jika server backend dimulai ulang.
+## Database
 
-Login admin merupakan fitur demonstrasi dan belum menggunakan autentikasi server yang aman.
+Aplikasi menggunakan Supabase PostgreSQL sebagai database untuk menyimpan data pendaftaran mahasiswa, berita, lowongan karir, dan informasi yudisium.
+
+## Catatan Keamanan
+
+- Login admin merupakan fitur demonstrasi.
+- Autentikasi belum menggunakan sistem keamanan server secara penuh.
+- File `.env` berisi konfigurasi rahasia Supabase dan tidak boleh diunggah ke GitHub.
